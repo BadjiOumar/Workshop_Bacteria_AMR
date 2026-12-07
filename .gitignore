@@ -1,0 +1,21 @@
+# Données brutes et volumineuses
+data/raw/*
+data/*.gz
+processed/**/*
+results/**/*.bam
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.fasta
+*.fna
+*.dmnd
+
+# Garder les .gitkeep
+!.gitkeep
+!data/raw/.gitkeep
+!processed/**/.gitkeep
+
+# Divers
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
